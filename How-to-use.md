@@ -10,3 +10,8 @@ Search for an image and copy its link.
 Paste the url in input box above and click on download.
 Our system will generate a download link.
 Done.
+
+
+
+
+Note: the old instruction is still available for reference
